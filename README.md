@@ -12,7 +12,7 @@ One complete donut recipe for 1 kg of high-protein flour: exact amounts (11 g in
 node main.ts
 ```
 
-`main.ts` (Node 22 standard library only, no network) writes the recipe (996 characters) to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`), byte-identically on every run.
+`main.ts` (Node 22 standard library only, no network) writes the recipe to `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`), byte-identically on every run.
 
 ---
 
